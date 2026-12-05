@@ -138,12 +138,6 @@ const work = (title: string): WorkItem => {
   return item;
 };
 
-/**
- * Placeholder for a subscriber / view count not filled in yet (the numbers may
- * later be fetched from YouTube at build time).
- */
-const COUNT_TBC = '—';
-
 /** The /work page list (same order as featured work and the hero playlist). Copy from the Notion "Work" page. */
 export const workProjects: WorkProject[] = [
   {
@@ -172,7 +166,6 @@ export const workProjects: WorkProject[] = [
       { label: 'Acquired by', value: 'AlphaGrep' },
       { label: 'Episodes', value: '25', newRow: true },
       { label: 'Views (till date)', value: '2.5 million+' },
-      { label: 'Subscribers', value: COUNT_TBC },
     ],
     watch: 'https://www.youtube.com/@CapMintStories',
     video: { src: withBase('/video/work/capmint.mp4') },
@@ -202,7 +195,6 @@ export const workProjects: WorkProject[] = [
       'A YouTube channel of smart, nuanced explainers on India’s economy and markets. We joined at about 500 subscribers. We made the first episodes, built the production setup and defined the tone, then trained the team to run it themselves.',
     facts: [
       { label: 'Made for', value: 'Elixir Equities' },
-      { label: 'Views (till date)', value: COUNT_TBC },
       { label: 'Subscribers', value: '186k+' },
     ],
     credit: 'Built with COZM, run in-house since the handover',

@@ -164,7 +164,7 @@ export const workProjects: WorkProject[] = [
     facts: [
       { label: 'Made for', value: 'CapMint' },
       { label: 'Acquired by', value: 'AlphaGrep' },
-      { label: 'Episodes', value: '25', newRow: true },
+      { label: 'Episodes', value: '25' },
       { label: 'Views (till date)', value: '2.5 million+' },
     ],
     watch: 'https://www.youtube.com/@CapMintStories',
